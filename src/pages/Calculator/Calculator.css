@@ -1,0 +1,75 @@
+.calculator-page * {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: large; /* 👈 ลดจาก xx-large */
+}
+
+/* กล่องเครื่องคิดเลข */
+.calculator-page .cal-container {
+  background-color: #f4e9ff;
+  margin: 1rem auto;
+  width: fit-content;
+  padding: 1rem;
+  border: 3px solid black;
+  border-radius: 20px;
+}
+
+/* หน้าจอแสดงผล */
+.calculator-page .cal-screen {
+  border: 2px solid black;
+  border-radius: 15px;
+  text-align: right;
+  padding: 0.5rem 0.75rem;
+  background-color: honeydew;
+  margin-bottom: 1rem;
+  font-size: 1.8rem; /* 👈 แสดงตัวเลขใหญ่ชัด แต่ไม่ล้น */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* ปุ่มหลัก */
+.calculator-page .cal-btn-blue,
+.calculator-page .cal-btn-red,
+.calculator-page .cal-btn-pink {
+  width: 2.6rem; /* 👈 ปรับให้ใหญ่ขึ้นเล็กน้อย */
+  height: 2.6rem;
+  margin: 0.2rem 0.15rem;
+  border-radius: 50%;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: all 0.15s ease;
+  cursor: pointer;
+  font-size: 1rem; /* 👈 ลดขนาดตัวอักษรในปุ่ม */
+}
+
+/* สีปุ่ม */
+.calculator-page .cal-btn-blue {
+  background-color: lightblue;
+}
+.calculator-page .cal-btn-red {
+  background-color: #ff4646;
+  color: white;
+}
+.calculator-page .cal-btn-pink {
+  background-color: #ffb6c1;
+}
+
+/* Hover */
+.calculator-page .cal-btn-hover-red:hover {
+  background-color: #ff9283;
+  transform: translateY(1px);
+}
+.calculator-page .cal-btn-hover-blue:hover {
+  background-color: #e1f7ff;
+  transform: translateY(1px);
+}
+.calculator-page .cal-btn-hover-pink:hover {
+  background-color: #fdd5da;
+  transform: translateY(1px);
+}
+
+/* ข้อความชื่อผู้จัดทำ */
+.calculator-page .student {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  margin-top: 10px;
+}

@@ -1,0 +1,46 @@
+.home-container {
+  text-align: center;
+  border: 1px solid;
+  height: 600px;
+  background-color: rgb(190, 203, 255);
+}
+
+img{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  margin-top: 1%;
+}
+
+.home-Htitle{
+  color: rgb(0, 0, 0);
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.home-title{
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.home-title-container{
+  margin-bottom: 0.5rem;
+}
+
+.home-name{
+  color: rgb(0, 57, 143);
+  font-size: 2rem;
+  margin-top: 2%;
+}
+
+.home-major{
+  color: rgb(0, 0, 0);
+  font-size: 1rem;
+  margin-top: 1%;
+}
+
+.home-caption{
+  color: rgb(255, 255, 255);
+  font-size: 1.5rem;
+  margin-top: 3%;
+}
